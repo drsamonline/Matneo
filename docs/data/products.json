@@ -8,7 +8,7 @@
     "price": "$4.00",
     "link": "",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=book-clinical-governance-manual",
-    "image": "https://drsamonline.github.io/Matneo/images/covers/book-clinical-governance-manual.jpg",
+    "image": "images/book-clinical-governance-manual.webp",
     "coverSource": "https://m.media-amazon.com/images/I/61IVE6sNZ7L._SL500_.jpg",
     "license": "All rights reserved (sold on Amazon)",
     "tagline": "20 essential SOPs, audits and rosters aligned with NABH, NQAS and the Clinical Establishments Act.",
@@ -40,7 +40,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "20 essential SOPs, audits and rosters aligned with NABH, NQAS and the Clinical Establishments Act.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "forge-commercial",
@@ -50,7 +55,7 @@
     "price": "Paid",
     "link": "mailto:sohilmomin2000@gmail.com?subject=Forge%20licence%20enquiry&body=Which%20licence%20are%20you%20after%20(personal%2C%20commercial%2C%20reseller%2FOEM)%3F%0A%0AWhat%20are%20you%20building%3F%0A",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=forge-commercial",
-    "image": "",
+    "image": "images/forge-commercial.webp",
     "license": "Proprietary (EULA)",
     "tagline": "Use Forge in commercial work, for one entity.",
     "description": "For companies, freelancers and client work: use Forge in commercial projects for one entity. Terms and pricing are in TERMS.md.",
@@ -63,7 +68,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Use Forge in commercial work, for one entity.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "forge-personal",
@@ -73,7 +83,7 @@
     "price": "Free",
     "link": "mailto:sohilmomin2000@gmail.com?subject=Forge%20licence%20enquiry&body=Which%20licence%20are%20you%20after%20(personal%2C%20commercial%2C%20reseller%2FOEM)%3F%0A%0AWhat%20are%20you%20building%3F%0A",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=forge-personal",
-    "image": "",
+    "image": "images/forge-personal.webp",
     "license": "Proprietary (EULA)",
     "tagline": "Use Forge on your own non-commercial repos.",
     "description": "Run the whole system — the workflows, the kits, the queue, the console — on your own non-commercial repositories. Attribution required; no resale.",
@@ -86,7 +96,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Use Forge on your own non-commercial repos.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "ntet-homoeopathy-course",
@@ -96,7 +111,7 @@
     "price": "₹999",
     "link": "https://drsamonline.github.io/Matneo/ntet/",
     "landingPage": "https://drsamonline.github.io/Matneo/ntet/",
-    "image": "https://drsamonline.github.io/Matneo/ntet/assets/blueprint.png",
+    "image": "images/ntet-homoeopathy-course.webp",
     "license": "Proprietary (single user, 365 days)",
     "tagline": "Offline course + 400-question CBT simulator for the NCH/NTA teaching test.",
     "description": "15 study days in plain English, a 112-term glossary, 400 questions with rationales, a full 100-question paper, four mocks, a sprint, two exam-style sets and a 2026-pattern set. One HTML file, works offline, licensed for 365 days from first activation. UPI payment, file and PIN sent by email.",
@@ -113,7 +128,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Offline course + 400-question CBT simulator for the NCH/NTA teaching test.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "book-open-materia-medica-paperback",
@@ -124,7 +144,7 @@
     "price": "$39.00",
     "link": "",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=book-open-materia-medica-paperback",
-    "image": "https://drsamonline.github.io/Matneo/images/covers/book-open-materia-medica-paperback.jpg",
+    "image": "images/book-open-materia-medica-paperback.webp",
     "coverSource": "https://m.media-amazon.com/images/I/41zuzYU9jnL._SL500_.jpg",
     "license": "All rights reserved (sold on Amazon)",
     "tagline": "The print edition — 750 pages, 344 classical remedy portraits in plain language.",
@@ -155,7 +175,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "The print edition — 750 pages, 344 classical remedy portraits in plain language.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "book-open-materia-medica",
@@ -166,7 +191,7 @@
     "price": "$3.18",
     "link": "",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=book-open-materia-medica",
-    "image": "https://drsamonline.github.io/Matneo/images/covers/book-open-materia-medica.jpg",
+    "image": "images/book-open-materia-medica.webp",
     "coverSource": "https://m.media-amazon.com/images/I/41ECNIS3B6L._SL500_.jpg",
     "license": "All rights reserved (sold on Amazon)",
     "tagline": "344 classical remedy portraits, each set beside the real pharmacology of its source substance.",
@@ -198,7 +223,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": true
+    "featured": true,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "344 classical remedy portraits, each set beside the real pharmacology of its source substance.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "book-9-shorts",
@@ -209,7 +239,7 @@
     "price": "$0.99",
     "link": "",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=book-9-shorts",
-    "image": "https://drsamonline.github.io/Matneo/images/covers/book-9-shorts.jpg",
+    "image": "images/book-9-shorts.webp",
     "coverSource": "https://m.media-amazon.com/images/I/713TwN8pOSL._SL500_.jpg",
     "license": "All rights reserved (sold on Amazon)",
     "tagline": "Nine short stories, nine experiences, nine lessons.",
@@ -237,7 +267,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": false
+    "featured": false,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Nine short stories, nine experiences, nine lessons.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "forge-reseller",
@@ -247,7 +282,7 @@
     "price": "Paid",
     "link": "mailto:sohilmomin2000@gmail.com?subject=Forge%20licence%20enquiry&body=Which%20licence%20are%20you%20after%20(personal%2C%20commercial%2C%20reseller%2FOEM)%3F%0A%0AWhat%20are%20you%20building%3F%0A",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=forge-reseller",
-    "image": "",
+    "image": "images/forge-reseller.webp",
     "license": "Proprietary (EULA)",
     "tagline": "Bundle Forge into your own product.",
     "description": "Embed Forge in something you ship and resell. A higher tier, with terms and pricing in TERMS.md.",
@@ -260,7 +295,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": false
+    "featured": false,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Bundle Forge into your own product.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "book-the-unbroken",
@@ -271,7 +311,7 @@
     "price": "$2.99",
     "link": "",
     "landingPage": "https://drsamonline.github.io/Matneo/product.html?id=book-the-unbroken",
-    "image": "https://drsamonline.github.io/Matneo/images/covers/book-the-unbroken.jpg",
+    "image": "images/book-the-unbroken.webp",
     "coverSource": "https://m.media-amazon.com/images/I/41-HC1uM1oL._SL500_.jpg",
     "license": "All rights reserved (sold on Amazon)",
     "tagline": "Short, hard poems and aphorisms on refusing to disappear.",
@@ -300,7 +340,12 @@
       "avg": 0,
       "count": 0
     },
-    "featured": false
+    "featured": false,
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "imageAlt": "Short, hard poems and aphorisms on refusing to disappear.",
+    "imageLoading": "lazy",
+    "imageCaptured": "2026-12-01"
   },
   {
     "id": "book-whispers-in-the-rain",
