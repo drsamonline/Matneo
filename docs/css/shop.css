@@ -449,3 +449,17 @@ p:last-child{margin-bottom:0}
   .site-head,.site-foot,.filters,.theme-btn{display:none}
   body{background:#fff;color:#000}
 }
+
+/* §17 — portfolio ---------------------------------------------------------- */
+.pf-grid{display:grid;gap:0;border-top:1px solid var(--line)}
+@media (min-width:48em){.pf-grid{grid-template-columns:repeat(2,1fr);column-gap:var(--s-7)}}
+.pf-card{display:grid;gap:.1rem;padding:var(--s-5) 0;border-bottom:1px solid var(--line);
+  transition:background var(--dur) var(--ease),padding-left var(--dur) var(--ease)}
+.pf-card:hover{background:var(--surface);padding-left:var(--s-2)}
+.pf-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.pf-card__kind{font-size:var(--t-label);font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent)}
+.pf-card h3{margin:.2rem 0 0;font-family:var(--font-display);font-size:1.08rem;font-weight:500;
+  letter-spacing:-.01em;color:var(--ink)}
+.pf-card p{margin:.2rem 0 0;font-size:var(--t-xs);color:var(--muted);line-height:1.45}
+.pf-card__host{margin-top:.4rem;font-size:var(--t-xs);color:var(--ink-2)}
