@@ -1,3 +1,9 @@
+
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="Matneo — An AI-powered digital products and automation platform — practical planners, templates, AI resources and offline browser tools." width="100%">
+</p>
+<!-- visual:end -->
 ![Screenshot](docs/shot.png)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
