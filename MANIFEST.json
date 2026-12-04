@@ -25,10 +25,10 @@
       "sha": "4a36342fcab700951adb18ae7adc930997f6c3f4"
     },
     "data/products.json": {
-      "at": "2026-12-01T22:52:20Z",
+      "sha": "9ea4c3604756a4bbe2554cc3dafc04e28ed8b5ee",
+      "producer": "drsoam@291339b",
       "class": "generated",
-      "producer": "drsoam@3938083",
-      "sha": "9ea4c3604756a4bbe2554cc3dafc04e28ed8b5ee"
+      "at": "2026-12-04T18:41:08Z"
     },
     "docs/404.html": {
       "at": "2026-11-15T14:48:02Z",
@@ -85,10 +85,10 @@
       "sha": "9e1b3032a8c331c84a8ab8535c5b438bd2eb0d8b"
     },
     "docs/data/products.json": {
-      "at": "2026-11-24T15:00:01Z",
+      "sha": "f89149ffc29939c620c080be43a7f84ecfc4e0d5",
+      "producer": "portfolio-fix@ae1b782",
       "class": "generated",
-      "producer": "drsoam@3938083",
-      "sha": "9ea4c3604756a4bbe2554cc3dafc04e28ed8b5ee"
+      "at": "2026-12-04T18:41:19Z"
     },
     "docs/downloads/index.html": {
       "at": "2026-11-15T14:58:46Z",
@@ -159,5 +159,5 @@
   },
   "locked": false,
   "schema": 1,
-  "updated": "2026-12-01T22:52:20Z"
+  "updated": "2026-12-04T18:41:19Z"
 }
