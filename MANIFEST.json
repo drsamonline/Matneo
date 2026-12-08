@@ -85,10 +85,10 @@
       "sha": "ea1eca07603779d347b838a4b0fe9459ea186303"
     },
     "docs/data/products.json": {
-      "at": "2026-11-24T15:00:01Z",
+      "sha": "f89149ffc29939c620c080be43a7f84ecfc4e0d5",
+      "producer": "portfolio-fix@ae1b782",
       "class": "generated",
-      "producer": "drsoam@3938083",
-      "sha": "9ea4c3604756a4bbe2554cc3dafc04e28ed8b5ee"
+      "at": "2026-12-08T18:35:28Z"
     },
     "docs/downloads/index.html": {
       "at": "2026-11-15T14:58:46Z",
@@ -159,5 +159,5 @@
   },
   "locked": false,
   "schema": 1,
-  "updated": "2026-12-08T15:41:27Z"
+  "updated": "2026-12-08T18:35:28Z"
 }
