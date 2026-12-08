@@ -25,9 +25,9 @@
       "sha": "4a36342fcab700951adb18ae7adc930997f6c3f4"
     },
     "data/products.json": {
-      "at": "2026-12-01T22:52:20Z",
+      "at": "2026-12-08T15:41:27Z",
       "class": "generated",
-      "producer": "drsoam@3938083",
+      "producer": "drsoam@b4e1a8b",
       "sha": "9ea4c3604756a4bbe2554cc3dafc04e28ed8b5ee"
     },
     "docs/404.html": {
@@ -159,5 +159,5 @@
   },
   "locked": false,
   "schema": 1,
-  "updated": "2026-12-08T15:25:06Z"
+  "updated": "2026-12-08T15:41:27Z"
 }
