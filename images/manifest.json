@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T20:18:07Z",
+  "generated": "2026-12-16T13:54:09Z",
   "budget_kb": 120,
   "products": {
     "book-9-shorts": {
@@ -26,7 +26,7 @@
       },
       "alt": "Book 9 Shorts",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "book-clinical-governance-manual": {
       "card": {
@@ -52,7 +52,7 @@
       },
       "alt": "Book Clinical Governance Manual",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "book-open-materia-medica-paperback": {
       "card": {
@@ -78,7 +78,7 @@
       },
       "alt": "Book Open Materia Medica Paperback",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "book-open-materia-medica": {
       "card": {
@@ -104,7 +104,7 @@
       },
       "alt": "Book Open Materia Medica",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "book-the-unbroken": {
       "card": {
@@ -130,7 +130,7 @@
       },
       "alt": "Book The Unbroken",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "forge-commercial": {
       "card": {
@@ -156,7 +156,7 @@
       },
       "alt": "Forge Commercial",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "forge-personal": {
       "card": {
@@ -182,7 +182,7 @@
       },
       "alt": "Forge Personal",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "forge-reseller": {
       "card": {
@@ -208,23 +208,23 @@
       },
       "alt": "Forge Reseller",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     },
     "ntet-homoeopathy-course": {
       "card": {
         "file": "ntet-homoeopathy-course.webp",
-        "bytes": 47756,
+        "bytes": 47692,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "ntet-homoeopathy-course-480.webp",
-          "bytes": 11812,
+          "bytes": 11736,
           "format": "WEBP"
         },
         "960": {
           "file": "ntet-homoeopathy-course-960.webp",
-          "bytes": 34648,
+          "bytes": 34680,
           "format": "WEBP"
         }
       },
@@ -234,7 +234,7 @@
       },
       "alt": "Ntet Homoeopathy Course",
       "loading": "lazy",
-      "captured": "2026-12-01"
+      "captured": "2026-12-16"
     }
   },
   "no_image": [],
