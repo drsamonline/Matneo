@@ -36,6 +36,8 @@ AI-powered digital products and automation platform.
 
 The whole site is the shop — a static storefront (plain HTML, CSS and JavaScript, no build step) served from <code>docs/</code> via GitHub Pages. Browse products, open a product page, read the blog and grab free resources. The catalogue is driven by a single data file, <code>docs/data/products.json</code>, so new products are added by editing that file.
 
+**Licence:** All rights reserved. See `LICENSE`.
+
 ## Support
 
 | | |
