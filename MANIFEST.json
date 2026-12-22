@@ -79,10 +79,10 @@
       "sha": "834acb6022d9c3f5bd8c7912eaf19c8a9c8fed7b"
     },
     "docs/data/posts.json": {
-      "at": "2026-12-16T00:14:25Z",
+      "at": "2026-12-22T11:25:44Z",
       "class": "generated",
       "producer": "drsoam@b4e1a8b",
-      "sha": "b8edff6f273a1f4aed1b1667a2a915f7b81d559c"
+      "sha": "b4b7e5dd93694958668764408a6c2d0ec6439ae4"
     },
     "docs/data/products.json": {
       "at": "2026-12-16T00:32:39Z",
@@ -159,5 +159,5 @@
   },
   "locked": false,
   "schema": 1,
-  "updated": "2026-12-16T00:32:39Z"
+  "updated": "2026-12-22T11:25:44Z"
 }
