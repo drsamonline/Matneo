@@ -1,136 +1,136 @@
 {
-  "generated": "2026-12-16T13:54:09Z",
+  "generated": "2027-01-01T10:34:57Z",
   "budget_kb": 120,
   "products": {
     "book-9-shorts": {
       "card": {
         "file": "book-9-shorts.webp",
-        "bytes": 34588,
+        "bytes": 20578,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "book-9-shorts-480.webp",
-          "bytes": 9784,
+          "bytes": 5692,
           "format": "WEBP"
         },
         "960": {
           "file": "book-9-shorts-960.webp",
-          "bytes": 25944,
+          "bytes": 15510,
           "format": "WEBP"
         }
       },
       "lqip": {
         "file": "book-9-shorts-lqip.webp",
-        "bytes": 102
+        "bytes": 76
       },
       "alt": "Book 9 Shorts",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "book-clinical-governance-manual": {
       "card": {
         "file": "book-clinical-governance-manual.webp",
-        "bytes": 48598,
+        "bytes": 34752,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "book-clinical-governance-manual-480.webp",
-          "bytes": 14106,
+          "bytes": 9526,
           "format": "WEBP"
         },
         "960": {
           "file": "book-clinical-governance-manual-960.webp",
-          "bytes": 37458,
+          "bytes": 26130,
           "format": "WEBP"
         }
       },
       "lqip": {
         "file": "book-clinical-governance-manual-lqip.webp",
-        "bytes": 98
+        "bytes": 78
       },
       "alt": "Book Clinical Governance Manual",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "book-open-materia-medica-paperback": {
       "card": {
         "file": "book-open-materia-medica-paperback.webp",
-        "bytes": 38776,
+        "bytes": 33312,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "book-open-materia-medica-paperback-480.webp",
-          "bytes": 10436,
+          "bytes": 8648,
           "format": "WEBP"
         },
         "960": {
           "file": "book-open-materia-medica-paperback-960.webp",
-          "bytes": 29000,
+          "bytes": 24668,
           "format": "WEBP"
         }
       },
       "lqip": {
         "file": "book-open-materia-medica-paperback-lqip.webp",
-        "bytes": 98
+        "bytes": 80
       },
       "alt": "Book Open Materia Medica Paperback",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "book-open-materia-medica": {
       "card": {
         "file": "book-open-materia-medica.webp",
-        "bytes": 42532,
+        "bytes": 37022,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "book-open-materia-medica-480.webp",
-          "bytes": 11672,
+          "bytes": 9944,
           "format": "WEBP"
         },
         "960": {
           "file": "book-open-materia-medica-960.webp",
-          "bytes": 31704,
+          "bytes": 27610,
           "format": "WEBP"
         }
       },
       "lqip": {
         "file": "book-open-materia-medica-lqip.webp",
-        "bytes": 96
+        "bytes": 72
       },
       "alt": "Book Open Materia Medica",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "book-the-unbroken": {
       "card": {
         "file": "book-the-unbroken.webp",
-        "bytes": 29110,
+        "bytes": 25870,
         "format": "WEBP"
       },
       "widths": {
         "480": {
           "file": "book-the-unbroken-480.webp",
-          "bytes": 8028,
+          "bytes": 7034,
           "format": "WEBP"
         },
         "960": {
           "file": "book-the-unbroken-960.webp",
-          "bytes": 21190,
+          "bytes": 18696,
           "format": "WEBP"
         }
       },
       "lqip": {
         "file": "book-the-unbroken-lqip.webp",
-        "bytes": 70
+        "bytes": 62
       },
       "alt": "Book The Unbroken",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "forge-commercial": {
       "card": {
@@ -156,7 +156,7 @@
       },
       "alt": "Forge Commercial",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "forge-personal": {
       "card": {
@@ -182,7 +182,7 @@
       },
       "alt": "Forge Personal",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "forge-reseller": {
       "card": {
@@ -208,7 +208,7 @@
       },
       "alt": "Forge Reseller",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     },
     "ntet-homoeopathy-course": {
       "card": {
@@ -234,7 +234,7 @@
       },
       "alt": "Ntet Homoeopathy Course",
       "loading": "lazy",
-      "captured": "2026-12-16"
+      "captured": "2027-01-01"
     }
   },
   "no_image": [],
